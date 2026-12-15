@@ -1,0 +1,297 @@
+{
+  "pbtResults": {
+    "2.3 Escribir prueba de propiedad para el formato de fechas": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326234929
+    },
+    "2.6 Escribir prueba de propiedad para campos obligatorios y casillas": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326396254
+    },
+    "2.7 Escribir prueba de propiedad para el email opcional": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326438713
+    },
+    "2.9 Escribir prueba de propiedad para la validación del importe": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326594494
+    },
+    "2.11 Escribir prueba de propiedad para donante y forma de pago obligatorios": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326701404
+    },
+    "4.3 Escribir prueba de propiedad para identificadores únicos y asociación": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326855096
+    },
+    "4.4 Escribir prueba de propiedad para la inicialización idempotente": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326876650
+    },
+    "4.2 Escribir prueba de propiedad para la persistencia de ida y vuelta": {
+      "status": "passed",
+      "lastRunTimestamp": 1797326877791
+    }
+  },
+  "executionHistory": {
+    "1. Preparar la estructura del proyecto y los datos iniciales": [
+      {
+        "executionId": "d189dbcd-e3b5-4a7c-9afb-c2e4effcc56d",
+        "chatSessionId": "sess_7240b198-f1f4-429c-9b7a-dc2e6f14df2a",
+        "timestamp": 1797325887759
+      },
+      {
+        "executionId": "d189dbcd-e3b5-4a7c-9afb-c2e4effcc56d",
+        "chatSessionId": "sess_7240b198-f1f4-429c-9b7a-dc2e6f14df2a",
+        "timestamp": 1797325935915
+      }
+    ],
+    "2.1 Implementar `src/js/formato.js`": [
+      {
+        "executionId": "13e31709-d50f-4921-ad04-06d4ee73e7f2",
+        "chatSessionId": "sess_98c98345-3116-42c1-9e80-8eaddf3fc36b",
+        "timestamp": 1797325985442
+      },
+      {
+        "executionId": "13e31709-d50f-4921-ad04-06d4ee73e7f2",
+        "chatSessionId": "sess_98c98345-3116-42c1-9e80-8eaddf3fc36b",
+        "timestamp": 1797326048689
+      }
+    ],
+    "2.4 Implementar `src/js/validadores.js`": [
+      {
+        "executionId": "13e31709-d50f-4921-ad04-06d4ee73e7f2",
+        "chatSessionId": "sess_98c98345-3116-42c1-9e80-8eaddf3fc36b",
+        "timestamp": 1797326052217
+      },
+      {
+        "executionId": "13e31709-d50f-4921-ad04-06d4ee73e7f2",
+        "chatSessionId": "sess_98c98345-3116-42c1-9e80-8eaddf3fc36b",
+        "timestamp": 1797326086420
+      }
+    ],
+    "2. Implementar formato y validación": [
+      {
+        "executionId": "13e31709-d50f-4921-ad04-06d4ee73e7f2",
+        "chatSessionId": "sess_98c98345-3116-42c1-9e80-8eaddf3fc36b",
+        "timestamp": 1797326091034
+      }
+    ],
+    "1.2 Crear `data/datos-iniciales.js`": [
+      {
+        "executionId": "b0f3da57-3223-4302-ae78-72ab2a258db2",
+        "chatSessionId": "sess_ed4da8c6-5009-42fa-b8e2-c346129ee632",
+        "timestamp": 1797326102557
+      },
+      {
+        "executionId": "b0f3da57-3223-4302-ae78-72ab2a258db2",
+        "chatSessionId": "sess_ed4da8c6-5009-42fa-b8e2-c346129ee632",
+        "timestamp": 1797326122571
+      }
+    ],
+    "1.1 Crear la estructura de carpetas y la configuración de pruebas": [
+      {
+        "executionId": "60130b65-6913-40cd-a4e6-e6c6e974e7e3",
+        "chatSessionId": "sess_2a88e710-3b7b-4542-a54a-34d73fb286a9",
+        "timestamp": 1797326130352
+      },
+      {
+        "executionId": "60130b65-6913-40cd-a4e6-e6c6e974e7e3",
+        "chatSessionId": "sess_2a88e710-3b7b-4542-a54a-34d73fb286a9",
+        "timestamp": 1797326139945
+      }
+    ],
+    "2.2 Escribir prueba de propiedad para el formato de importes": [
+      {
+        "executionId": "87b0d5c0-3a13-493c-8b74-6fced51a66f9",
+        "chatSessionId": "sess_1f7bc12e-8b66-4903-a4e9-48b525a87151",
+        "timestamp": 1797326149126
+      },
+      {
+        "executionId": "87b0d5c0-3a13-493c-8b74-6fced51a66f9",
+        "chatSessionId": "sess_1f7bc12e-8b66-4903-a4e9-48b525a87151",
+        "timestamp": 1797326198073
+      }
+    ],
+    "2.3 Escribir prueba de propiedad para el formato de fechas": [
+      {
+        "executionId": "a652a842-955d-4dc4-88d5-319764b14d28",
+        "chatSessionId": "sess_ad8c34c8-33ca-43e3-b817-b618fa71b553",
+        "timestamp": 1797326206943
+      },
+      {
+        "executionId": "a652a842-955d-4dc4-88d5-319764b14d28",
+        "chatSessionId": "sess_ad8c34c8-33ca-43e3-b817-b618fa71b553",
+        "timestamp": 1797326242875
+      }
+    ],
+    "2.5 Escribir prueba de propiedad para la validación de NIF": [
+      {
+        "executionId": "55212f8f-54f0-4209-a00a-eb30ee87af9c",
+        "chatSessionId": "sess_02cd8178-7732-41ec-ab17-3cbc329e28c1",
+        "timestamp": 1797326261767
+      },
+      {
+        "executionId": "55212f8f-54f0-4209-a00a-eb30ee87af9c",
+        "chatSessionId": "sess_02cd8178-7732-41ec-ab17-3cbc329e28c1",
+        "timestamp": 1797326323555
+      }
+    ],
+    "2.6 Escribir prueba de propiedad para campos obligatorios y casillas": [
+      {
+        "executionId": "207a345e-2f7f-4336-89b2-e78111b8a4f0",
+        "chatSessionId": "sess_09bda7ab-037d-49d6-b043-9783df13cc54",
+        "timestamp": 1797326340710
+      },
+      {
+        "executionId": "207a345e-2f7f-4336-89b2-e78111b8a4f0",
+        "chatSessionId": "sess_09bda7ab-037d-49d6-b043-9783df13cc54",
+        "timestamp": 1797326405225
+      }
+    ],
+    "2.7 Escribir prueba de propiedad para el email opcional": [
+      {
+        "executionId": "0d77b947-404c-4bd4-a868-905861c4a9a1",
+        "chatSessionId": "sess_1734fdaa-975a-4677-84e9-805ec4f3edaa",
+        "timestamp": 1797326412798
+      },
+      {
+        "executionId": "0d77b947-404c-4bd4-a868-905861c4a9a1",
+        "chatSessionId": "sess_1734fdaa-975a-4677-84e9-805ec4f3edaa",
+        "timestamp": 1797326447110
+      }
+    ],
+    "2.8 Escribir prueba de propiedad para la unicidad de NIF": [
+      {
+        "executionId": "e7a22916-eb66-4e8c-a444-52df9191ed2b",
+        "chatSessionId": "sess_eb07b002-2e07-4dc0-8050-0ba1002ac279",
+        "timestamp": 1797326470122
+      },
+      {
+        "executionId": "e7a22916-eb66-4e8c-a444-52df9191ed2b",
+        "chatSessionId": "sess_eb07b002-2e07-4dc0-8050-0ba1002ac279",
+        "timestamp": 1797326521566
+      }
+    ],
+    "2.9 Escribir prueba de propiedad para la validación del importe": [
+      {
+        "executionId": "3f0ee0c6-889d-4f60-a5d5-80154843d566",
+        "chatSessionId": "sess_ee51e8b0-df6d-4798-ada2-42240c3a0c4d",
+        "timestamp": 1797326536007
+      },
+      {
+        "executionId": "3f0ee0c6-889d-4f60-a5d5-80154843d566",
+        "chatSessionId": "sess_ee51e8b0-df6d-4798-ada2-42240c3a0c4d",
+        "timestamp": 1797326604713
+      }
+    ],
+    "2.10 Escribir prueba de propiedad para la validación de la fecha": [
+      {
+        "executionId": "ffea3860-3787-4bde-9817-ec9576d725a8",
+        "chatSessionId": "sess_b3e50e21-164e-4393-a960-ca549db40212",
+        "timestamp": 1797326612706
+      },
+      {
+        "executionId": "ffea3860-3787-4bde-9817-ec9576d725a8",
+        "chatSessionId": "sess_b3e50e21-164e-4393-a960-ca549db40212",
+        "timestamp": 1797326641732
+      }
+    ],
+    "2.11 Escribir prueba de propiedad para donante y forma de pago obligatorios": [
+      {
+        "executionId": "766c298d-d45e-4c3f-b58c-512e6120952f",
+        "chatSessionId": "sess_85147680-120a-4bb1-8dc9-ed028203910b",
+        "timestamp": 1797326654774
+      },
+      {
+        "executionId": "766c298d-d45e-4c3f-b58c-512e6120952f",
+        "chatSessionId": "sess_85147680-120a-4bb1-8dc9-ed028203910b",
+        "timestamp": 1797326708671
+      }
+    ],
+    "3. Checkpoint: formato y validación": [
+      {
+        "executionId": "966561ab-9d37-4480-9866-109b749ce11e",
+        "chatSessionId": "sess_8c2621d5-113c-47b0-bb21-eb6a55be2bdf",
+        "timestamp": 1797326716970
+      },
+      {
+        "executionId": "966561ab-9d37-4480-9866-109b749ce11e",
+        "chatSessionId": "sess_8c2621d5-113c-47b0-bb21-eb6a55be2bdf",
+        "timestamp": 1797326734052
+      }
+    ],
+    "4.1 Implementar `src/js/almacen.js`": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326753676
+      },
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326807476
+      }
+    ],
+    "4.2 Escribir prueba de propiedad para la persistencia de ida y vuelta": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326817246
+      },
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326886997
+      },
+      {
+        "executionId": "da9bc8d6-7d76-4502-bf5b-eaced9916724",
+        "chatSessionId": "sess_5451c22a-91c1-4350-825e-be0f324d8972",
+        "timestamp": 1797326910894
+      }
+    ],
+    "4.3 Escribir prueba de propiedad para identificadores únicos y asociación": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326819955
+      },
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326888074
+      }
+    ],
+    "4.4 Escribir prueba de propiedad para la inicialización idempotente": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326822241
+      },
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326888458
+      }
+    ],
+    "4.5 Escribir prueba de propiedad para la recuperación ante datos corruptos": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326824350
+      },
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326889412
+      }
+    ],
+    "4. Implementar la persistencia en `localStorage`": [
+      {
+        "executionId": "b414a7f2-2ac9-4cf8-8039-9fe707694de3",
+        "chatSessionId": "sess_1dc00f05-9548-4364-8be7-e158ecb29ce2",
+        "timestamp": 1797326889487
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · Puente Solidario Aragón</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3954'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23B45309'/%3E%3Cpath d='M6 40 Q32 8 58 40' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M6 40 H58' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M20 40 V30 M32 40 V24 M44 40 V30' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 50 Q14 44 22 50 T38 50 T54 50' fill='none' stroke='%232DBE96' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header></header>
+<main id="contenido">
+  <section class="hero" aria-labelledby="titulo-hero">
+    <div>
+      <p class="eyebrow">Inclusión social · Apoyo educativo · Empleo</p>
+      <h1 id="titulo-hero">Fundación Puente Solidario Aragón</h1>
+      <p>Tendemos puentes entre las personas y las oportunidades en Aragón: acompañamos a familias en riesgo de exclusión, damos apoyo educativo a niños y jóvenes, y ayudamos a personas desempleadas a encontrar un empleo digno.</p>
+      <div class="hero-acciones">
+        <a class="boton boton-acento" href="donaciones.html">Registrar una donación</a>
+        <a class="boton boton-claro" href="nosotros.html#transparencia">Ver transparencia</a>
+      </div>
+    </div>
+    <svg class="hero-ilustracion" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
+      <circle cx="248" cy="52" r="26" fill="#b45309"/>
+      <path d="M20 120 Q160 -10 300 120" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M20 120 H300" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M70 120 V82 M115 120 V58 M160 120 V50 M205 120 V58 M250 120 V82" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M10 156 Q45 134 80 156 T150 156 T220 156 T290 156 T330 156" fill="none" stroke="#2dbe96" stroke-width="7" stroke-linecap="round"/>
+      <path d="M10 180 Q45 158 80 180 T150 180 T220 180 T290 180 T330 180" fill="none" stroke="#2dbe96" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+    </svg>
+  </section>
+
+  <section class="seccion" aria-labelledby="titulo-impacto">
+    <h2 id="titulo-impacto">Nuestro impacto en cifras</h2>
+    <ul class="kpis">
+      <li class="tarjeta kpi"><span class="kpi-valor" id="kpi-total">—</span><span class="kpi-etiqueta">Total recaudado</span></li>
+      <li class="tarjeta kpi"><span class="kpi-valor" id="kpi-donantes">—</span><span class="kpi-etiqueta">Donantes activos</span></li>
+      <li class="tarjeta kpi"><span class="kpi-valor" id="kpi-certificados">—</span><span class="kpi-etiqueta">Certificados emitidos</span></li>
+      <li class="tarjeta kpi"><span class="kpi-valor">91 %</span><span class="kpi-etiqueta">Destinado directo a proyectos</span></li>
+    </ul>
+    <p class="ayuda">Cifras calculadas en directo con los datos guardados en este navegador (datos ficticios de demostración).</p>
+  </section>
+
+  <section class="seccion" aria-labelledby="titulo-calculadora">
+    <h2 id="titulo-calculadora">Calcule su impacto y su desgravación</h2>
+    <p class="intro">Elija un importe y vea qué proyecto social financia y cuánto le devuelve Hacienda en el IRPF (80 % de los primeros 250 €).</p>
+    <div class="calculadora tarjeta">
+      <fieldset class="importes">
+        <legend>Importe de la donación</legend>
+        <div class="importes-botones">
+          <button type="button" data-importe="25" aria-pressed="false">25 €</button>
+          <button type="button" data-importe="50" aria-pressed="false">50 €</button>
+          <button type="button" data-importe="150" aria-pressed="false">150 €</button>
+          <button type="button" data-importe="250" aria-pressed="false">250 €</button>
+        </div>
+      </fieldset>
+      <div class="resultado" id="resultado-calculo" aria-live="polite">
+        <p>Seleccione un importe para ver el resultado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="titulo-accesos">
+    <h2 id="titulo-accesos">Acceso rápido</h2>
+    <ul class="accesos">
+      <li>
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+        <h3>La ONG</h3>
+        <p>Conozca nuestra misión, visión, programas y cómo usamos los fondos.</p>
+        <a class="boton" href="nosotros.html">Ir a La ONG</a>
+      </li>
+      <li>
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg></span>
+        <h3>Entidad</h3>
+        <p>Consulte y edite la ficha de la entidad beneficiaria.</p>
+        <a class="boton" href="entidad.html">Ir a Entidad</a>
+      </li>
+      <li>
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14.2c2.4.3 4 2.1 4 5.3"/></svg></span>
+        <h3>Donantes</h3>
+        <p>Dé de alta donantes y consulte el listado.</p>
+        <a class="boton" href="donantes.html">Ir a Donantes</a>
+      </li>
+      <li>
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v9h14v-9M12 8c-2.500 0-4.500-1-4.500-2.700S9 2.500 10.200 3.400C11.500 4.400 12 8 12 8zM12 8c2.500 0 4.500-1 4.500-2.700S15 2.500 13.800 3.400C12.500 4.400 12 8 12 8z"/></svg></span>
+        <h3>Donaciones</h3>
+        <p>Registre donaciones y emita certificados individuales o anuales en PDF.</p>
+        <a class="boton" href="donaciones.html">Ir a Donaciones</a>
+      </li>
+      <li>
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.500"/><circle cx="17" cy="17" r="2.500"/></svg></span>
+        <h3>Fiscalidad</h3>
+        <p>Simule la deducción en el IRPF y exporte el Modelo 182.</p>
+        <a class="boton" href="fiscalidad.html">Ir a Fiscalidad</a>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer></footer>
+  <script src="../data/datos-iniciales.js"></script>
+  <script src="js/ong.js"></script>
+  <script src="js/formato.js"></script>
+  <script src="js/validadores.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/certificado.js"></script>
+  <script src="js/fiscalidad.js"></script>
+  <script src="js/ui/comun.js"></script>
+  <script src="js/ui/accesibilidad.js"></script>
+  <script src="js/ui/pagina-inicio.js"></script>
+</body>
+</html>

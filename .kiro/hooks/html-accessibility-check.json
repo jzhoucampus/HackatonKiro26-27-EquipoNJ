@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Revisión de accesibilidad HTML al guardar",
+      "trigger": "PostFileSave",
+      "description": "Al guardar un .html dentro de src/, revisa que input/select tengan label asociado y que img tenga alt, y avisa en el chat si falta alguno.",
+      "matcher": "(^|[\\\\/])src[\\\\/].*\\.html$",
+      "action": {
+        "type": "agent",
+        "prompt": "Se acaba de guardar un archivo .html dentro de src/. Lee ese archivo y revisa: 1) Cada <input> y <select> tiene un <label> asociado: <label for=\"id\"> que coincida con el id del campo, o el campo está anidado dentro de un <label>. Ignora <input type=\"hidden\">, y considera válido aria-label o aria-labelledby como alternativa, mencionándolo. 2) Cada <img> tiene el atributo alt (un alt vacío alt=\"\" es válido para imágenes decorativas). Responde en el chat solo si falta algo: indica el archivo, la línea aproximada, la etiqueta afectada y cómo corregirlo. Si todo está correcto, no escribas nada. No modifiques el archivo salvo que el usuario lo pida."
+      }
+    }
+  ]
+}

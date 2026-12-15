@@ -1,0 +1,12 @@
+{
+  "name": "gestion-donaciones-certificados",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gestión de donaciones y certificados fiscales para una ONG (sitio estático, datos ficticios).",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.0"
+  }
+}

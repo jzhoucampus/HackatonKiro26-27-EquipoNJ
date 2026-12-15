@@ -120,6 +120,26 @@ Aplicación web accesible y responsive diseñada para que entidades sin fines lu
 - `data/`: Conjunto de datos sintéticos ficticios (`mock-data.json`) para pruebas y demostración.
 - `docs/`: Documentación legal orientativa (`legal.md`) y guion de presentación (`pitch.md`).
 
+## Páginas y funcionalidades
+Todas las páginas están en `src/` y comparten cabecera, navegación, barra de accesibilidad y enlaces a aviso legal y privacidad.
+
+| Página | Contenido |
+|---|---|
+| `index.html` | Portada con **KPIs en vivo** (total recaudado, donantes activos y certificados emitidos, calculados desde los datos guardados en el navegador) y **calculadora de impacto y desgravación**: al elegir un importe muestra qué proyecto financia y cuánto devuelve el IRPF (80 % de los primeros 250 €). |
+| `nosotros.html` | Vista **«La ONG»**: historia de la Fundación Puente Solidario Aragón, misión, visión y valores, programas sociales (Mochilas con Futuro, Puente al Empleo, Despensa Vecinal de Proximidad) con su equivalencia de impacto, **barras de transparencia** sobre el destino de los fondos (91 % acción social directa, 6 % gestión y auditoría, 3 % captación) y datos registrales y fiscales. |
+| `entidad.html` | Ficha de la entidad: denominación, NIF y acogida a la Ley 49/2002. |
+| `donantes.html` | Alta y listado de donantes. Los **NIF se muestran parcialmente ocultos** (botón «Mostrar NIF» para verlos) y cada donante se puede **exportar en JSON** (derecho de acceso y portabilidad, RGPD). |
+| `donaciones.html` | Registro de donaciones en dinero, histórico, **certificado individual** por donación y formulario de **certificado anual** por donante y ejercicio. Cada fila ofrece ver el certificado y **descargar el PDF directamente**. |
+| `certificado.html` | Certificado imprimible con el contenido del artículo 24 de la Ley 49/2002, **sello circular SVG** de la fundación y **Código Seguro de Verificación (CSV)** con formato `PSA-XXXX-XXXX-XXXX-XXXX`. Botones para imprimir y **Descargar PDF** (A4, generado con `html2pdf.js`). |
+| `fiscalidad.html` | **Simulador de la deducción del IRPF** por donante y ejercicio, y **exportación a CSV del Modelo 182** (declaración informativa de donativos, formato orientativo). |
+| `aviso-legal.html`, `privacidad.html` | Textos legales orientativos. |
+
+### Funcionalidades transversales
+- **Barra de accesibilidad** en todas las páginas: alto contraste, texto más grande, lectura fácil y **lectura en voz alta** con la síntesis de voz del navegador (`speechSynthesis`). Las preferencias se conservan durante la sesión y el botón se desactiva con aviso si el navegador no admite voz.
+- **Certificados**: el PDF se genera siempre con fondo blanco y texto negro, sin los modos de accesibilidad.
+- **Protección de datos**: enmascaramiento de NIF en listados y exportación JSON de los datos de cada donante.
+
+> La descarga del PDF carga `html2pdf.js` desde un CDN, por lo que necesita conexión a Internet. Sin ella, se puede usar la opción de imprimir.
 ## Cómo arrancar la aplicación
 
 1. Clona o descarga este repositorio.
@@ -134,6 +154,7 @@ Aplicación web accesible y responsive diseñada para que entidades sin fines lu
 - [x] Contraste de color igual o superior a **4,5:1** en textos normales y elementos interactivos.
 - [x] Todos los campos de formulario cuentan con etiquetas `<label>` vinculadas explícitamente y mensajes de error claros.
 - [x] Todas las imágenes y logotipos disponen de atributo `alt` descriptivo.
+- [x] Barra de accesibilidad con alto contraste, texto grande, lectura fácil y lectura en voz alta (`speechSynthesis`).
 
 ## Checklist de Diseño Responsive
 
@@ -146,3 +167,5 @@ Aplicación web accesible y responsive diseñada para que entidades sin fines lu
 
 - Todos los nombres, direcciones y NIF incluidos en el proyecto (`G00000000`, `00000001T`, etc.) son **100 % ficticios y sintéticos**.
 - Los formularios de alta incluyen información básica de protección de datos y casilla de consentimiento **desmarcada por defecto**.
+- Los NIF de los listados de donantes se muestran **parcialmente ocultos** y se pueden revelar a demanda.
+- Cada donante puede **exportar sus datos en JSON** desde donantes.html.

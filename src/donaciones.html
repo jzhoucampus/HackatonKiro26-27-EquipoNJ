@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donaciones · Puente Solidario Aragón</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3954'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23B45309'/%3E%3Cpath d='M6 40 Q32 8 58 40' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M6 40 H58' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M20 40 V30 M32 40 V24 M44 40 V30' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 50 Q14 44 22 50 T38 50 T54 50' fill='none' stroke='%232DBE96' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header></header>
+<main id="contenido">
+  <h1>Donaciones</h1>
+  <h2>Nueva donación</h2>
+  <p id="sin-donantes" class="aviso aviso-info" hidden>No hay donantes registrados. <a href="donantes.html">Registre un donante</a> antes de añadir una donación.</p>
+  <form id="form-donacion" novalidate>
+    <div class="campo">
+      <label for="donanteId">Donante</label>
+      <select id="donanteId" name="donanteId"></select>
+    </div>
+    <div class="campo">
+      <label for="fecha">Fecha</label>
+      <input type="date" id="fecha" name="fecha">
+    </div>
+    <div class="campo">
+      <label for="importe">Importe en euros</label>
+      <input type="text" id="importe" name="importe" inputmode="decimal">
+      <p class="ayuda">Por ejemplo: 25,50</p>
+    </div>
+    <div class="campo">
+      <label for="formaPago">Forma de pago</label>
+      <select id="formaPago" name="formaPago"></select>
+    </div>
+    <div><button type="submit" id="enviar-donacion">Registrar donación</button></div>
+  </form>
+  <h2>Listado de donaciones</h2>
+  <p id="donaciones-vacio" hidden>Todavía no hay donaciones registradas.</p>
+  <table id="tabla-donaciones" class="apilable">
+    <thead><tr><th scope="col">Fecha</th><th scope="col">Donante</th><th scope="col" class="derecha">Importe</th><th scope="col">Forma de pago</th><th scope="col">Certificado</th></tr></thead>
+    <tbody id="lista-donaciones"></tbody>
+  </table>
+  <h2>Certificado anual</h2>
+  <p>Agrupa todas las donaciones de un mismo donante en un ejercicio (2025 o 2026) en un único certificado, que podrá imprimir o descargar en PDF.</p>
+  <form id="form-anual" method="get" action="certificado.html" class="filtros" novalidate>
+    <div class="campo">
+      <label for="donante-anual">Donante</label>
+      <select id="donante-anual" name="donante"></select>
+    </div>
+    <div class="campo">
+      <label for="anio-anual">Ejercicio</label>
+      <select id="anio-anual" name="anio"></select>
+    </div>
+    <div><button type="submit" id="emitir-anual">Emitir certificado anual</button></div>
+  </form>
+</main>
+<footer></footer>
+  <script src="../data/datos-iniciales.js"></script>
+  <script src="js/ong.js"></script>
+  <script src="js/formato.js"></script>
+  <script src="js/validadores.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/certificado.js"></script>
+  <script src="js/ui/comun.js"></script>
+  <script src="js/ui/accesibilidad.js"></script>
+  <script src="js/ui/pagina-donaciones.js"></script>
+</body>
+</html>

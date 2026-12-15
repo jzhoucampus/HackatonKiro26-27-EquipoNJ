@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entidad · Puente Solidario Aragón</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3954'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23B45309'/%3E%3Cpath d='M6 40 Q32 8 58 40' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M6 40 H58' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M20 40 V30 M32 40 V24 M44 40 V30' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 50 Q14 44 22 50 T38 50 T54 50' fill='none' stroke='%232DBE96' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header></header>
+<main id="contenido">
+  <h1>Ficha de la entidad</h1>
+  <p>Estos datos aparecen en los certificados de donación. Todos los campos son obligatorios.</p>
+  <form id="form-entidad" novalidate>
+    <div class="campo">
+      <label for="denominacion">Denominación</label>
+      <input type="text" id="denominacion" name="denominacion" autocomplete="organization">
+    </div>
+    <div class="campo">
+      <label for="nif">NIF</label>
+      <input type="text" id="nif" name="nif">
+    </div>
+    <div class="campo">
+      <label for="domicilio">Domicilio</label>
+      <input type="text" id="domicilio" name="domicilio" autocomplete="street-address">
+    </div>
+    <div class="campo campo-casilla">
+      <input type="checkbox" id="acogidaLey49" name="acogidaLey49">
+      <label for="acogidaLey49">La entidad está acogida al régimen fiscal de la Ley 49/2002</label>
+    </div>
+    <div><button type="submit">Guardar ficha</button></div>
+  </form>
+  <h2>Datos de demostración</h2>
+  <p>Sustituye los datos guardados en este navegador (entidad, donantes y donaciones) por los datos ficticios iniciales. Se perderán los cambios realizados.</p>
+  <div><button type="button" id="restaurar-demo">Restaurar datos de demo</button></div>
+</main>
+<footer></footer>
+  <script src="../data/datos-iniciales.js"></script>
+  <script src="js/ong.js"></script>
+  <script src="js/formato.js"></script>
+  <script src="js/validadores.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/certificado.js"></script>
+  <script src="js/ui/comun.js"></script>
+  <script src="js/ui/accesibilidad.js"></script>
+  <script src="js/ui/pagina-entidad.js"></script>
+</body>
+</html>

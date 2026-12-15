@@ -7,24 +7,21 @@
 ---
 
 ## Bloque 1: Propósito, Impacto Social y Problema Real (0:00 – 0:45) — Persona B
-
-> *"Buenos días. Imaginad una entidad como la **Fundación Puente Solidario Aragón**, aquí en Zaragoza: una ONG que destina el 91 % de cada euro a inclusión social —desde kits escolares por 25 € hasta itinerarios de empleo por 150 €—.*
+> *"Buenos días. Imaginad la **Fundación Puente Solidario Aragón**: nació en Zaragoza en 2018 como una red vecinal de apoyo escolar y hoy está presente en las tres provincias de Aragón. Sus tres programas son **Mochilas con Futuro**, **Puente al Empleo** y **Despensa Vecinal de Proximidad**, y destina el 91 % de cada euro a acción social: 25 € financian un kit escolar y 150 € un mes de tutorización laboral.*
 >
-> *Cuando un donante colabora con ellos, tiene derecho a desgravarse esa aportación gracias a la **Ley 49/2002**. Sin embargo, las ONG pequeñas pierden horas emitiendo certificados fiscales a mano en Word o Excel, y un simple error en el NIF, en la fecha o al omitir el carácter irrevocable invalida la deducción en la Renta del donante.*
+> *Cuando un donante colabora con ellos, puede desgravarse la aportación gracias a la **Ley 49/2002**. Sin embargo, las ONG pequeñas pierden horas emitiendo certificados a mano en Word o Excel, y un error en el NIF, en la fecha o al omitir el carácter irrevocable invalida la deducción en la Renta del donante.*
 >
-> *Por eso hemos desarrollado una aplicación web gratuita, accesible y sin barreras técnicas que conecta la transparencia social de la fundación con la emisión automática de certificados fiscales oficiales y el cumplimiento estricto del RGPD."*
+> *Por eso hemos desarrollado una aplicación web gratuita y accesible que conecta la transparencia de la fundación con la emisión automática de certificados fiscales y el cumplimiento del RGPD."*
 
 ---
 
 ## Bloque 2: Accesibilidad, Diseño Responsive y Protección de Datos (0:45 – 1:15) — Persona B
-
-> *"Como esta herramienta está pensada para personal y voluntariado del tercer sector —y también para que cualquier donante pueda consultarla desde su móvil—, hemos diseñado la interfaz bajo tres pilares técnicos:*
-> 1. ***Accesibilidad WCAG 2.1 nivel AA:** contraste elevado, navegación completa por teclado con foco visible y etiquetas semánticas claras.*
-> 2. ***Diseño Mobile-First desde 320 píxeles:** funciona sin scroll horizontal ni recortes en cualquier teléfono móvil.*
-> 3. ***Privacidad desde el diseño (RGPD):** trabajamos con datos 100 % ficticios, consentimiento explícito desmarcado por defecto y textos legales integrados."*
+> *"Como la herramienta es para personal, voluntariado y donantes que la consultan desde el móvil, la hemos diseñado sobre tres pilares:*
+> 1. ***Accesibilidad WCAG 2.1 nivel AA:** contraste elevado, navegación por teclado con foco visible, etiquetas claras y una barra de accesibilidad con alto contraste, texto grande, lectura fácil y lectura en voz alta.*
+> 2. ***Diseño Mobile-First desde 320 píxeles:** sin scroll horizontal ni recortes en cualquier teléfono.*
+> 3. ***Privacidad desde el diseño (RGPD):** datos 100 % ficticios, consentimiento desmarcado por defecto, NIF parcialmente ocultos y exportación de los datos de cada donante en JSON."*
 
 ---
-
 ## Bloque 3: Metodología Spec-Driven con Kiro (1:15 – 2:00) — Persona A
 
 > *"Para construirla no hemos empezado escribiendo código a ciegas, sino siguiendo el flujo **Spec-Driven** de **Kiro**:*
@@ -36,9 +33,11 @@
 ---
 
 ## Bloque 4: Demostración en Vivo y Cierre (2:00 – 3:00) — Persona A
-
 *(Acciones en pantalla mientras se narra)*
-1. **Mostrar la ficha de la entidad y transparencia (0:10):** Enseñar los datos de *Fundación Puente Solidario Aragón* acogida a la Ley 49/2002 y los indicadores principales (KPIs).
-2. **Alta rápida de donante y donación (0:20):** Registrar una aportación económica mostrando la validación de NIF, el consentimiento RGPD y el cálculo automático de impacto social.
-3. **Generación de Certificado Oficial (0:20):** Emitir el certificado fiscal (individual o anual agrupado), pulsar **Imprimir / Descargar PDF** y mostrar la vista limpia en A4 con el NIF, la fecha, el carácter irrevocable y el destino a fines de interés general.
-4. **Cierre (0:10):** *"Con Kiro hemos pasado de una necesidad real del tercer sector a una aplicación completa, accesible y legalmente rigurosa en tiempo récord. Muchas gracias."*
+1. **La ONG y portada (0:10):** Mostrar `nosotros.html` con la historia, los programas y las barras de transparencia de la *Fundación Puente Solidario Aragón*, y los KPIs en vivo de la portada.
+2. **Alta rápida de donante y donación (0:10):** Registrar una aportación con validación de NIF y consentimiento RGPD; en la portada, la calculadora de impacto muestra qué financia el importe y su desgravación.
+3. **Certificado anual (0:15):** En Donaciones, emitir el certificado anual de un donante y señalar el sello circular, el código de verificación `PSA-…` y los datos del artículo 24 (NIF, fecha, carácter irrevocable).
+4. **Descarga PDF (0:05):** Pulsar **Descargar PDF** y abrir el A4 generado.
+5. **Lectura en voz alta (0:10):** Activar el botón de la barra de accesibilidad para que el navegador lea la pantalla.
+6. **Simulador y Modelo 182 (0:05):** En `fiscalidad.html`, mostrar la deducción estimada por donante y exportar el CSV del Modelo 182.
+7. **Cierre (0:05):** *"Con Kiro hemos pasado de una necesidad real del tercer sector a una aplicación completa, accesible y legalmente rigurosa. Muchas gracias."*

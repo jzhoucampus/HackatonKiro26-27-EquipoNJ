@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiscalidad · Puente Solidario Aragón</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3954'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23B45309'/%3E%3Cpath d='M6 40 Q32 8 58 40' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M6 40 H58' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M20 40 V30 M32 40 V24 M44 40 V30' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 50 Q14 44 22 50 T38 50 T54 50' fill='none' stroke='%232DBE96' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header></header>
+<main id="contenido">
+  <h1>Fiscalidad: simulador IRPF y Modelo 182</h1>
+  <div class="nota-fiscal">
+    <p><strong>Estimación orientativa.</strong> No constituye asesoramiento fiscal y utiliza datos ficticios. Reglas aplicadas a cada persona física donante y ejercicio:</p>
+    <ul>
+      <li>Deducción del 80 % sobre los primeros 250 € donados.</li>
+      <li>Deducción del 40 % sobre el resto, o del 45 % si el donante es recurrente (había donado a la entidad en algún ejercicio anterior).</li>
+      <li>Las personas jurídicas tributan por el Impuesto sobre Sociedades, por lo que no se calcula su deducción en el IRPF.</li>
+    </ul>
+  </div>
+  <form id="form-fiscal" class="filtros" novalidate>
+    <div class="campo">
+      <label for="ejercicio">Ejercicio</label>
+      <select id="ejercicio" name="ejercicio"></select>
+    </div>
+    <div><button type="button" id="exportar-182">Exportar CSV Modelo 182</button></div>
+  </form>
+  <h2>Deducción estimada por donante</h2>
+  <p id="fiscal-vacio" hidden>No hay donaciones registradas en el ejercicio seleccionado.</p>
+  <table id="tabla-fiscal" class="apilable">
+    <thead><tr><th scope="col">Donante</th><th scope="col">Tipo</th><th scope="col" class="derecha">Total donado</th><th scope="col">Recurrente</th><th scope="col" class="derecha">Deducción estimada</th><th scope="col">Cálculo</th></tr></thead>
+    <tbody id="lista-fiscal"></tbody>
+  </table>
+</main>
+<footer></footer>
+  <script src="../data/datos-iniciales.js"></script>
+  <script src="js/ong.js"></script>
+  <script src="js/formato.js"></script>
+  <script src="js/validadores.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/certificado.js"></script>
+  <script src="js/fiscalidad.js"></script>
+  <script src="js/ui/comun.js"></script>
+  <script src="js/ui/accesibilidad.js"></script>
+  <script src="js/ui/pagina-fiscalidad.js"></script>
+</body>
+</html>

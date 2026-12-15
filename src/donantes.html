@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donantes · Puente Solidario Aragón</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3954'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23B45309'/%3E%3Cpath d='M6 40 Q32 8 58 40' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M6 40 H58' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M20 40 V30 M32 40 V24 M44 40 V30' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M6 50 Q14 44 22 50 T38 50 T54 50' fill='none' stroke='%232DBE96' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header></header>
+<main id="contenido">
+  <h1>Donantes</h1>
+  <h2>Nuevo donante</h2>
+  <form id="form-donante" novalidate>
+    <div class="campo">
+      <label for="nombre">Nombre o razón social</label>
+      <input type="text" id="nombre" name="nombre">
+    </div>
+    <div class="campo">
+      <label for="nif">NIF</label>
+      <input type="text" id="nif" name="nif">
+    </div>
+    <div class="campo">
+      <label for="domicilio">Domicilio</label>
+      <input type="text" id="domicilio" name="domicilio" autocomplete="street-address">
+    </div>
+    <div class="campo">
+      <label for="email">Correo electrónico (opcional)</label>
+      <input type="email" id="email" name="email" autocomplete="email">
+    </div>
+    <p class="ayuda">Información básica sobre protección de datos: responsable, la entidad beneficiaria; finalidad, gestionar las donaciones y emitir certificados fiscales; derechos de acceso, rectificación y supresión. Más información en la <a href="privacidad.html">Política de Privacidad</a>.</p>
+    <div class="campo campo-casilla">
+      <input type="checkbox" id="consentimientoRgpd" name="consentimientoRgpd">
+      <label for="consentimientoRgpd">El donante consiente el tratamiento de sus datos personales según la Política de Privacidad</label>
+    </div>
+    <div><button type="submit">Registrar donante</button></div>
+  </form>
+  <h2>Listado de donantes</h2>
+  <p id="donantes-vacio" hidden>Todavía no hay donantes registrados.</p>
+  <p class="ayuda">Por protección de datos, los NIF se muestran parcialmente ocultos.</p>
+  <div class="acciones"><button type="button" id="alternar-nif" aria-pressed="false">Mostrar NIF</button></div>
+  <table id="tabla-donantes" class="apilable">
+    <thead><tr><th scope="col">Nombre</th><th scope="col">NIF</th><th scope="col">Domicilio</th><th scope="col">Correo electrónico</th><th scope="col">Acciones</th></tr></thead>
+    <tbody id="lista-donantes"></tbody>
+  </table>
+</main>
+<footer></footer>
+  <script src="../data/datos-iniciales.js"></script>
+  <script src="js/ong.js"></script>
+  <script src="js/formato.js"></script>
+  <script src="js/validadores.js"></script>
+  <script src="js/almacen.js"></script>
+  <script src="js/certificado.js"></script>
+  <script src="js/ui/comun.js"></script>
+  <script src="js/ui/accesibilidad.js"></script>
+  <script src="js/ui/pagina-donantes.js"></script>
+</body>
+</html>
