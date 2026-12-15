@@ -109,3 +109,40 @@ La evaluación ponderada se aplica a cada participante o pareja finalista sobre 
 | **Presentación** | 15 % | Claridad del pitch, demo con datos realistas y respuestas al jurado. |
 
 *Regla del núcleo obligatorio: la funcionalidad se valora sobre el núcleo obligatorio (hasta el 80 % de su peso). Las mejoras y el desafío completan el 20 % restante. Si el núcleo no funciona, las mejoras no puntúan.*
+# Gestor de Donaciones y Certificados Fiscales (Ley 49/2002)
+
+Aplicación web accesible y responsive diseñada para que entidades sin fines lucrativos acogidas al régimen fiscal de la **Ley 49/2002** puedan gestionar su ficha institucional, registrar donantes y donaciones en dinero, y emitir certificados fiscales individuales y anuales listos para imprimir o exportar a PDF.
+
+## Estructura del Proyecto
+
+- `.kiro/`: Especificaciones (`specs/`), reglas globales (`steering/`) y automatizaciones (`hooks/`) generadas con Kiro IDE.
+- `src/`: Código fuente de la aplicación web (HTML5, CSS3, JavaScript).
+- `data/`: Conjunto de datos sintéticos ficticios (`mock-data.json`) para pruebas y demostración.
+- `docs/`: Documentación legal orientativa (`legal.md`) y guion de presentación (`pitch.md`).
+
+## Cómo arrancar la aplicación
+
+1. Clona o descarga este repositorio.
+2. Abre el archivo `src/index.html` directamente en cualquier navegador moderno (Chrome, Firefox, Edge, Safari) o ejecútalo mediante una extensión como **Live Server** en VS Code / Kiro.
+3. La aplicación carga automáticamente los datos ficticios de ejemplo. Para restablecer los datos iniciales, utiliza la opción de reiniciar datos de prueba o limpia el almacenamiento local (`localStorage`).
+
+## Checklist de Accesibilidad (WCAG 2.1 AA)
+
+- [x] Atributo de idioma `lang="es"` declarado en el documento HTML.
+- [x] Estructura semántica con regiones claras (`<header>`, `<nav>`, `<main>`, `<footer>`) y jerarquía lógica de encabezados (`<h1>`–`<h3>`).
+- [x] Navegación completa mediante teclado (`Tab` / `Shift+Tab`) con indicador de foco visible (`:focus-visible`).
+- [x] Contraste de color igual o superior a **4,5:1** en textos normales y elementos interactivos.
+- [x] Todos los campos de formulario cuentan con etiquetas `<label>` vinculadas explícitamente y mensajes de error claros.
+- [x] Todas las imágenes y logotipos disponen de atributo `alt` descriptivo.
+
+## Checklist de Diseño Responsive
+
+- [x] Diseño adaptable (*Mobile-First*) funcional desde **320px** de ancho hasta pantallas de escritorio sin scroll horizontal.
+- [x] Áreas interactivas (botones, enlaces, casillas de verificación) con tamaño mínimo accesible de **44x44px**.
+- [x] Tablas y listados adaptados a pantallas pequeñas sin pérdida de información.
+- [x] Hoja de estilos específica de impresión (`@media print`) para generar certificados limpios en formato A4.
+
+## Protección de Datos
+
+- Todos los nombres, direcciones y NIF incluidos en el proyecto (`G00000000`, `00000001T`, etc.) son **100 % ficticios y sintéticos**.
+- Los formularios de alta incluyen información básica de protección de datos y casilla de consentimiento **desmarcada por defecto**.
